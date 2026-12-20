@@ -1,0 +1,9 @@
+# Gizli klasörler (sanal ortam, önbellek, editör ayarları); yalnızca .streamlit depoya girer
+.*/
+!.streamlit/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+# Çalışma sırasında üretilen dosyalar
+var/
